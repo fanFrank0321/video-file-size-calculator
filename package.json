@@ -1,0 +1,13 @@
+{
+  "name": "video-file-size-calculator",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "example": "node examples/usage.mjs",
+    "test": "node --test"
+  }
+}
