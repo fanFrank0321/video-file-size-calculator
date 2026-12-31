@@ -4,6 +4,12 @@ Can you fit a two-minute clip into 25 MB? At 4 Mbps for video and 128 kbps for a
 
 [Try the video file size calculator on Go Cleaner](https://www.thetopcleaner.com/tools/video-file-size-calculator/?utm_source=github&utm_medium=referral&utm_campaign=go_cleaner_android_cleanup&utm_content=video_file_size_readme) to change the duration, bitrate or size limit. The JavaScript functions below run locally with numbers only. They never open or upload a video.
 
+## Try the offline demo
+
+Compare two clips at the same 50 MB target. Drag the duration slider to see how 128 kbps audio changes the bitrate available for video.
+
+Open [Same file size, twice the video length](examples/double-duration.html) on GitHub, choose **Download raw file**, then open the saved HTML file in a browser. The file contains the calculator code and works offline. The link to Go Cleaner needs an internet connection.
+
 ## Run the examples
 
 Use Node.js 22 or later. From the repository root, run these commands without installing dependencies.
